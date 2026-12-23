@@ -6,7 +6,7 @@ About 5 minutes. You need a ChatGPT account that can read images and browse the 
 On the repo's GitHub page, click the green **Code** button, then **Download ZIP**, and unzip it. If you use git: `git clone` the repo.
 
 ## Step 2. Create a Project
-In ChatGPT's sidebar, click **Projects**, then **New project**. Call it "Run this post". A Project keeps the instructions and files together, so every chat in it works the same way.
+In ChatGPT's sidebar, click **Projects**, then **New project**. Call it "Post to Pipeline". A Project keeps the instructions and files together, so every chat in it works the same way.
 
 ## Step 3. Add the instructions
 Open the Project, click the three dots, and choose **Project settings**. Open [`project-instructions.md`](project-instructions.md), copy everything between the two lines, and paste it into **Instructions**. Save.

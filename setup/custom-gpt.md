@@ -4,7 +4,7 @@ Prefer one link you can open anywhere, or want to share it with your team? Build
 
 ## Steps
 1. In ChatGPT, open **GPTs**, then **Create**, then the **Configure** tab.
-2. **Name:** Run This Post by Frontal
+2. **Name:** Post to Pipeline
 3. **Description:** Screenshot any LinkedIn strategy, competitor ad, landing page or sales playbook, add your website, and get a campaign, content and a plan for your company. By the Frontal team.
 4. **Instructions:** paste everything between the two lines in `setup/project-instructions.md`.
 5. **Knowledge:** upload `knowledge/run-this-post.md` and `knowledge/frontal-playbook.md`. Add `knowledge/my-company.md` only if you filled it in and it is for you or your team alone.

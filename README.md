@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h1 align="center">Run This Post</h1>
+<h1 align="center">Post to Pipeline</h1>
 
 <p align="center">
   <b>You have saved hundreds of LinkedIn strategies. How many have you actually run?</b><br>
@@ -51,7 +51,7 @@ Each page has the exact words to say, everything you get back, and what good loo
 ## Quick start
 
 1. **Download.** Click the green **Code** button on this page, then **Download ZIP**, and unzip it.
-2. **Create a Project.** In ChatGPT, click **Projects**, then **New project**. Call it "Run this post".
+2. **Create a Project.** In ChatGPT, click **Projects**, then **New project**. Call it "Post to Pipeline".
 3. **Add the instructions.** In the Project, click the three dots, then **Project settings**. Paste the text from [`setup/project-instructions.md`](setup/project-instructions.md) into **Instructions**.
 4. **Upload 2 files** from the `knowledge` folder: `run-this-post.md` and `frontal-playbook.md`.
 5. **Optional:** fill in [`knowledge/my-company.md`](knowledge/my-company.md) and upload it too. ChatGPT then skips the website step and answers are sharper.
@@ -121,7 +121,7 @@ These rules are in the Project instructions, so they apply to every answer.
   </a>
 </p>
 
-[Frontal](https://frontal.so) builds and runs GTM systems for B2B companies. Run This Post uses Frontal's own playbooks, published free. More free plays at [stealthisgtm.com](https://stealthisgtm.com).
+[Frontal](https://frontal.so) builds and runs GTM systems for B2B companies. Post to Pipeline uses Frontal's own playbooks, published free. More free plays at [stealthisgtm.com](https://stealthisgtm.com).
 
 Want the right plays run for your team? **[Book 30 minutes with our team](https://book.frontal.so/)**.
 
