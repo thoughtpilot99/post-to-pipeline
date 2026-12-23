@@ -74,8 +74,6 @@ For "how we got X" posts, carousels, threads and playbooks people share on Linke
 - Steps that only work in one market, such as US-only data sources.
 - Steps that need LinkedIn automation. ChatGPT swaps in a version you do by hand.
 
-
-
 ---
 
 ## Run this post: a competitor's ad
@@ -97,8 +95,6 @@ For any ad you see in your feed, on Google, or in the public LinkedIn Ad Library
 - Your ads never name the competitor and never copy their words.
 - Every claim in your ads is in your company snapshot, or marked [add proof here].
 - Each ad has one clear action.
-
-
 
 ---
 
@@ -122,8 +118,6 @@ For a page you think converts well: a competitor's, a company you admire, or a p
 - The new headline says who it is for and what they get, in under 12 words.
 - Every section answers a question your buyer has before buying.
 - No invented customer logos, numbers or quotes. Gaps say [add proof here].
-
-
 
 ---
 
@@ -150,8 +144,6 @@ For discovery frameworks, objection guides, call scripts, qualification methods 
 - Answers to objections use only proof from your company snapshot.
 - The cheat sheet fits on one screen.
 
-
-
 ---
 
 ## Run this post: a cold email or message
@@ -175,5 +167,3 @@ For an email or LinkedIn message that made you reply, or one a creator shared as
 - Nothing claims a result you do not have.
 - The ask is easy to say yes to, such as something useful, not "30 minutes this week?".
 - It reads like a person wrote it: short lines, no buzzwords, no em dashes.
-
-

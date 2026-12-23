@@ -11,7 +11,6 @@ read = lambda p: open(os.path.join(ROOT, p), encoding="utf-8").read().strip()
 
 def kind(path):
     t = read(os.path.relpath(path, ROOT))
-    t = re.sub(r"\n## (Try it|Example \(made-up company\))\n.*?(?=\n## |\Z)", "\n", t, flags=re.S)  # samples are for GitHub readers; keep made-up facts away from ChatGPT
     t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)
     return re.sub(r"\n{3,}", "\n\n", re.sub(r"^# ", "## ", t.replace("\n## ", "\n### ")))
 
@@ -25,12 +24,12 @@ for f in glob.glob(os.path.join(ROOT, "**", "*.md"), recursive=True):
     t = open(f, encoding="utf-8").read(); name = os.path.relpath(f, ROOT)
     if "\u2014" in t: problems.append(f"{name}: em dash")
     if re.search(r"coldiq", t, re.I): problems.append(f"{name}: mentions ColdIQ")
-    for link in re.findall(r"\]\(([^)#]+\.(?:md|png))\)", t):
+    for link in re.findall(r"(?:\]\(|srcset=\"|src=\")([^)#\"]+\.(?:md|svg|png))", t):
         if not link.startswith("http") and not os.path.exists(os.path.join(os.path.dirname(f), link)):
             problems.append(f"{name}: broken link {link}")
 for k in kinds:
     t = read(os.path.relpath(k, ROOT))
-    for part in ["## Say this", "## What you get back", "**The campaign", "**The content", "**The execution plan", "## What good looks like", "## Try it", "## Example (made-up company)"]:
+    for part in ["## Say this", "## What you get back", "**The campaign", "**The content", "**The execution plan", "## What good looks like"]:
         if part not in t: problems.append(f"{os.path.relpath(k, ROOT)}: missing '{part}'")
 instr = read("setup/project-instructions.md").split("---", 1)[1]
 if len(instr) > 8000: problems.append(f"project instructions are {len(instr)} characters; custom GPTs allow 8,000")

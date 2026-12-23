@@ -1,6 +1,6 @@
 # The Frontal playbook
 
-How Frontal runs GTM, in short rules ChatGPT can apply to your company. Every rule comes from something Alex Vacca published, linked at the end of the line. ChatGPT: use these rules when you plan or judge GTM work. Do not quote Frontal's numbers as if they were the user's.
+How Frontal runs GTM, in short rules ChatGPT can apply to your company. Every rule comes from something Frontal founder Alex Vacca published, linked at the end of the line. ChatGPT: use these rules when you plan or judge GTM work. Do not quote Frontal's numbers as if they were the user's.
 
 ## Start from who already paid
 - Build your buyer profile from your last 30 to 50 closed-won deals, not from a wish list. Write each part so someone outside the company could check it. [source](https://x.com/itsalexvacca/status/2128557792755847507)
